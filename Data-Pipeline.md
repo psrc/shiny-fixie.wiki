@@ -1,4 +1,4 @@
-# Step 1: Rulesy - Programmatic data cleaning + prep Trip table for Shiny-Fixie
+# Step 1: Rulesy - Programmatic Data cleaning + Prep Trip Table for Shiny-Fixie
 
 Important to make sure we updated every variable in the final dataset (e.g., number of trips per day/person/household, number of complete days) 
 
@@ -14,7 +14,9 @@ Create UI that provides information and activates functions
 
  
 
-# Step 3: Combinations of Update Query and Stored Procedures by Function
+# Step 3: Combinations of Update Query and Stored Procedures by Action
+
+the steps to go through for each action to update tables in database
 
 ## Edit trip 
 
@@ -51,3 +53,7 @@ Create UI that provides information and activates functions
 
 - require trace data!
 
+# Step 4: Post Fixie data finalization
+
+- recalculate all derived fields
+- weighting
