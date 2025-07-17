@@ -18,6 +18,7 @@
  
 
 3. Shiny-Fixie 
+
     Shiny-Fixie includes
 
     - a shiny app designed for manual data cleaning
