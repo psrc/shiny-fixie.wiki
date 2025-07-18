@@ -8,9 +8,9 @@ Important to make sure we updated every variable in the final dataset (e.g., num
 - Variables that should not be edited or changed 
 - Variables that should be recalculated only after cleaning process is completed (Remove these variables from the editing trip table to avoid confusion)
 
-## Step 2: Shiny-Fixie Trip Record Editor 
+## Step 2: Shiny-Fixie App
 
-Create UI that provides information and activates functions 
+Shiny-Fixie app provides information and activates functions 
 
  
 
