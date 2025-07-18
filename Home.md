@@ -14,10 +14,10 @@
 
 2. Rulesy 
 
-    - a set of scripts in SQL for automatic data cleaning process, identifying error flags and generating tables ready for Shiny-Fixie (manual data cleaning)
+    - a set of scripts in SQL for automatic data cleaning process, identifying error flags and generating tables ready for Shiny-Fixie
  
 
-3. Shiny-Fixie 
+3. Shiny-Fixie: manual data cleaning
 
     Shiny-Fixie includes
 
@@ -25,6 +25,8 @@
     - a set of [stored procedures](https://github.com/psrc/travel-survey-QC-Clean/tree/main/survey_data_cleaning) that update tables in database
 
 4. Post-Fixie cleaning
+
+    - update all derived variables from cleaned data
 
 5. Data cleaning tracker
 
