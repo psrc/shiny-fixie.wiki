@@ -14,6 +14,8 @@
 
 ## Step 1: Rulesy - Programmatic Data cleaning (trip linking) + Prep Trip Table for Shiny-Fixie
 
+- complete documentation on Rulesy ([Issue #35](https://github.com/psrc/shiny-fixie/issues/35))
+
 1. Prep trip table
 
     - create a trip table for data cleaning: the table should only include variables relevant to data cleaning
