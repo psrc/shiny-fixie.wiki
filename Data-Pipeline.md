@@ -68,8 +68,7 @@ These are the steps to go through for each action to update tables in database
  
 
 3. Dismiss flag 
-    - Send update query to database: update psrc_resolved to 1 
-    - Trigger stored procedures: generate_error_flags   
+    - Trigger stored procedures: dismiss_flag
 
  
 
