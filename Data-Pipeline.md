@@ -84,5 +84,5 @@ These are the steps to go through for each action to update tables in database
 
 ## Step 4: Post Fixie data finalization
 
-    - recalculate all derived fields: make sure we updated every variable in the final dataset (e.g., number of trips per day/person/household, number of complete days) 
-    - weighting
+- recalculate all derived fields: make sure we updated every variable in the final dataset (e.g., number of trips per day/person/household, number of complete days) 
+- weighting
