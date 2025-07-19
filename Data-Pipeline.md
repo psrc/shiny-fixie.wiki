@@ -12,8 +12,9 @@
 2. (Determine legitimate home and standard work location)
 
 
-## Step 1: Rulesy - Programmatic Data cleaning (trip linking) + Prep Trip Table for Shiny-Fixie
+## Step 1: Rulesy
 
+- Rulesy cleans data programmatically, performs trip linking and preps tables for Shiny-Fixie
 - complete documentation on Rulesy ([Issue #35](https://github.com/psrc/shiny-fixie/issues/35))
 
 ### Processes
