@@ -43,6 +43,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 ### Prep Tables for Shiny-Fixie
 
 - save tables as temporal tables
+- double check if values in all variables match with codebook
 
 
 ## Step 2: Shiny-Fixie App
