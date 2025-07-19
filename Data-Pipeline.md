@@ -51,9 +51,9 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 The Shiny-Fixie app collects data edits and executes update query/ stored procedures to update tables in database
 
 
-### Combinations of Update Query and Stored Procedures by Action
+### Main features
 
-These are the steps to go through for each action to update tables in database
+These are the full list of update queries and stored procedures to go through for each action to update tables in database
 
 1. Edit trip 
     - Send update query to database: Identify edited variables and their values to write update queries 
