@@ -12,7 +12,7 @@
     - develop metrics (number of error flags, NAs) to assess if the data needs cleaning, how much cleaner the data is after each process 
  
 
-2. Rulesy 
+2. [Rulesy](https://github.com/psrc/shiny-fixie/wiki/Rulesy)
 
     - a set of scripts in SQL for automatic data cleaning process, identifying error flags and generating tables ready for Shiny-Fixie
  
