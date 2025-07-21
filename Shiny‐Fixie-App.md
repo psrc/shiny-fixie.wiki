@@ -19,7 +19,7 @@ These are the full list of update queries and stored procedures to go through fo
 
 2. Add trip (create blank trip, add reverse trip, add return home trip)
     - Identify variables that can be inferred from previous trip record and their values to show in trip editor pane 
-    - Same data validation process
+    - Same data validation process as Edit trip
     - Send update query to database 
     - Trigger stored procedures: update_tripnum, recalculate_after_edit, generate_error_flags 
 
