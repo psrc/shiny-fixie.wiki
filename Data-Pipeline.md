@@ -6,11 +6,11 @@
     - raw data tables
     - data cleaning codebook
 
-## Step 1: Rulesy
+## Step 1: [Rulesy](https://github.com/psrc/shiny-fixie/wiki/Rulesy)
 
 Rulesy cleans data programmatically, performs trip linking and preps tables for Shiny-Fixie
 
-- complete documentation on Rulesy ([Issue #35](https://github.com/psrc/shiny-fixie/issues/35))
+- complete documentation on [Rulesy](https://github.com/psrc/shiny-fixie/wiki/Rulesy) ([Issue #35](https://github.com/psrc/shiny-fixie/issues/35))
 
 ### Processes
 
