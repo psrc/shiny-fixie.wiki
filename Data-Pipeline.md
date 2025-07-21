@@ -29,7 +29,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 - double check if values in all variables match with codebook (example: -995 in hhmember variables)
 
 
-## Step 2: [Shiny-Fixie App](https://github.com/psrc/shiny-fixie/wiki/Shiny%E2%80%90Fixie-App#main-features)
+## Step 2: [Shiny-Fixie App](https://github.com/psrc/shiny-fixie/wiki/Shiny%E2%80%90Fixie-App)
 
 The Shiny-Fixie app collects data edits and executes update query/ stored procedures to update tables in database
 
