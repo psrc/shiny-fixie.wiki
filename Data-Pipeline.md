@@ -32,7 +32,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
     - Classify origin purpose when ‘other’ or missing
     - Classify destination purposes
 
-4. [Trip Linking]
+4. [Trip Linking](https://github.com/psrc/shiny-fixie/wiki/Trip-Linking)
 
 5. Mode number standardization, including access and egress characterization
 
