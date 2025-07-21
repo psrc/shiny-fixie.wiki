@@ -6,12 +6,6 @@
     - raw data tables
     - data cleaning codebook
 
-### Processes
-
-1. (Add additional fields, including geometry; create indices)
-2. (Determine legitimate home and standard work location)
-
-
 ## Step 1: Rulesy
 
 Rulesy cleans data programmatically, performs trip linking and preps tables for Shiny-Fixie
@@ -25,12 +19,20 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
     - create a trip table for data cleaning: the table should only include variables relevant to data cleaning
     - development at [Issue #25](https://github.com/psrc/shiny-fixie/issues/25)
     - Processes: [rulesy_setup_triptable.sql](https://github.com/psrc/travel-survey-QC-Clean/blob/main/survey_data_cleaning/rulesy_setup_triptable.sql)
+        - (Add additional fields, including geometry; create indices)
+        - (Determine legitimate home and standard work location)
 
-2. Run HHSurvey.recalculate_after_edit
+2. Procedure to recalculate derived fields (This is used both in Rulesy and Fixie.) 
 
-3. (Corrections to purpose)
+    - Run HHSurvey.recalculate_after_edit
 
-4. Trip Linking
+3. Data Corrections
+
+    - Revise travelers count to reflect passengers
+    - Classify origin purpose when ‘other’ or missing
+    - Classify destination purposes
+
+4. [Trip Linking]
 
 5. Mode number standardization, including access and egress characterization
 
