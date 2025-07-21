@@ -11,6 +11,7 @@ These are the full list of update queries and stored procedures to go through fo
         - longitude value (`origin_lng`, `dest_lng`) must be between -180 and 180 inclusive
         - latitude value (`origin_lat`, `dest_lat`) must be between -90 and 90 inclusive
         - arrival time must be later than departure time
+        - More validations? ([Issue #30](https://github.com/psrc/shiny-fixie/issues/30))
     - Send update query to database: Identify edited variables and their values to write update queries 
     - Trigger stored procedures: recalculate_after_edit, generate_error_flags 
 
