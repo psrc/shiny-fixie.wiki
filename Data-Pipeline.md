@@ -12,7 +12,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 
 - complete documentation on [Rulesy](https://github.com/psrc/shiny-fixie/wiki/Rulesy) ([Issue #35](https://github.com/psrc/shiny-fixie/issues/35))
 
-### [Processes](https://github.com/psrc/shiny-fixie/wiki/Rulesy#processes)
+### [Rulesy Processes](https://github.com/psrc/shiny-fixie/wiki/Rulesy#processes)
 
 1. Prep trip table
 2. Procedure to recalculate derived fields (This is used both in Rulesy and Fixie.) 
