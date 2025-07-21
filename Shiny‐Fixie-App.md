@@ -6,13 +6,19 @@ The Shiny-Fixie app collects data edits and executes update query/ stored proced
 These are the full list of update queries and stored procedures to go through for each action to update tables in database
 
 1. Edit trip 
+    - Data Validation: validate if data edits are accurate, complete, and have consistent data type before executing update query
+        - must be positive value: `distance_miles`
+        - longitude value (`origin_lng`, `dest_lng`) must be between -180 and 180 inclusive
+        - latitude value (`origin_lat`, `dest_lat`) must be between -90 and 90 inclusive
+        - arrival time must be later than departure time
     - Send update query to database: Identify edited variables and their values to write update queries 
     - Trigger stored procedures: recalculate_after_edit, generate_error_flags 
 
  
 
-2. Add trip (create blank trip, add reverse trip, add return home trip) 
+2. Add trip (create blank trip, add reverse trip, add return home trip)
     - Identify variables that can be inferred from previous trip record and their values to show in trip editor pane 
+    - Same data validation process
     - Send update query to database 
     - Trigger stored procedures: update_tripnum, recalculate_after_edit, generate_error_flags 
 
