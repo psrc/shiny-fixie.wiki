@@ -33,7 +33,6 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 
 The Shiny-Fixie app collects data edits and executes update query/ stored procedures to update tables in database
 
-
 ### [Shiny-Fixie Main features](https://github.com/psrc/shiny-fixie/wiki/Shiny%E2%80%90Fixie-App#main-features#main-features)
 
 1. Edit trip 
