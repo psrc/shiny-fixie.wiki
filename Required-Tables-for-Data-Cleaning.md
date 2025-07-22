@@ -109,7 +109,7 @@ why do we need to clean up variables in the trip table?
 
 variables below will be removed from HHSurvey.Trip table
 
-1. calculated variables after cleaning process is completed
+1. calculated variables after cleaning process is completed (in Post-Fixie step)
 
     - "depart_date"
     - "depart_dow"
