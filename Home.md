@@ -28,8 +28,8 @@
 
     - update all derived variables from cleaned data
 
-5. [`hhts_cleaning` Database](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning)
+5. `hhts_cleaning` Database
 
-    - a database that stores all data tables, views and stored procedures
+    - a database that stores all data tables, views and stored procedures ([hhts_cleaning repo](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning))
     - temporal data tables in `hhts_cleaning` database that tracks all data edits (includes all previous records and when records are valid from and valid to, but not who made the edits)
 
