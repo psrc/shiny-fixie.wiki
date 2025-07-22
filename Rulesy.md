@@ -4,7 +4,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 
 ### Processes
 
-1. Prep trip table
+1. Prep [trip table](https://github.com/psrc/shiny-fixie/wiki/Required-Tables-for-Data-Cleaning)
 
     - create a trip table for data cleaning: the table should only include variables relevant to data cleaning
     - development at [Issue #25](https://github.com/psrc/shiny-fixie/issues/25)
