@@ -42,7 +42,7 @@ The Shiny-Fixie app collects data edits and executes update query/ stored proced
 5. Trip linking 
 6. Trip unlinking 
 
-## Step 4: Post Fixie data finalization
+## Step 3: Post Fixie data finalization
 
 - recalculate all derived fields: make sure we updated every variable in the final dataset (e.g., number of trips per day/person/household, number of complete days) 
 - weighting
