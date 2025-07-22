@@ -2,7 +2,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 
 - complete documentation on Rulesy ([Issue #35](https://github.com/psrc/shiny-fixie/issues/35))
 
-### Processes
+# Processes
 
 1. Prep [trip table](https://github.com/psrc/shiny-fixie/wiki/Required-Tables-for-Data-Cleaning)
 
@@ -46,3 +46,11 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
     - Mode changed from non-vehicular to vehicular if travel window is too narrow and vehicular time approximates reported time 
 
 8. Flag inconsistencies for further scrutiny
+
+# steps to get Rulesy ready for data cleaning
+
+- check trip linking process with modeling team
+    - involved stored procedures: 
+[HHSurvey.trip_link_prep.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.trip_link_prep.sql), 
+[HHSurvey.link_trips.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.link_trips.sql), 
+[HHSurvey.examine_link_ingredients.sql](https://github.com/psrc/hhts_cleaning/blob/d6c6b3949d64d15ddb88826baab030dfd71003ce/hhts_cleaning/Stored%20Procedures/HHSurvey.examine_link_ingredients.sql#L5)
