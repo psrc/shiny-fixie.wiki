@@ -1,3 +1,8 @@
+| Tables                                   | 
+| ---------------------------------------- | 
+| [Trip Table (HHSurvey.Trip)](https://github.com/psrc/shiny-fixie/wiki/Required-Tables-for-Data-Cleaning#trip-table-hhsurveytrip)               | 
+| [Error Flags  (HHSurvey.trip_error_flags)](https://github.com/psrc/shiny-fixie/wiki/Required-Tables-for-Data-Cleaning#error-flags-hhsurveytrip_error_flags) | 
+
 # Trip Table (HHSurvey.Trip)
 
 why do we need to clean up variables in the trip table?
