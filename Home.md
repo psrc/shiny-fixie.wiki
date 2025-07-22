@@ -22,14 +22,15 @@
     Shiny-Fixie includes
 
     - a shiny app designed for manual data cleaning
-    - a set of stored procedures ([travel-survey-QC-Clean repo](https://github.com/psrc/travel-survey-QC-Clean/tree/main/survey_data_cleaning)) that update tables in database
+    - a set of stored procedures (psrc/[hhts_cleaning](https://github.com/psrc/hhts_cleaning/tree/main)/[hhts_cleaning](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning)
+/[Stored Procedures](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning/Stored%20Procedures)) that update tables in database
 
 4. Post-Fixie cleaning
 
     - update all derived variables from cleaned data
 
-5. `hhts_cleaning` Database
+5. `hhts_cleaning` Database ([hhts_cleaning repo](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning))
 
-    - a database that stores all data tables, views and stored procedures ([hhts_cleaning repo](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning))
+    - a database that stores all data tables, views and stored procedures 
     - temporal data tables in `hhts_cleaning` database that tracks all data edits (includes all previous records and when records are valid from and valid to, but not who made the edits)
 
