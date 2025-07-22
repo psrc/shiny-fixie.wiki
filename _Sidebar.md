@@ -5,6 +5,7 @@ The wiki describes the data cleaning process for the PSRC Household Travel Surve
 ### [Data Pipeline](https://github.com/psrc/shiny-fixie/wiki/Data-Pipeline)
 
 - [Rulesy](https://github.com/psrc/shiny-fixie/wiki/Rulesy)
+    - [Required Tables for Data Cleaning](https://github.com/psrc/shiny-fixie/wiki/Required-Tables-for-Data-Cleaning)
 - [Trip Linking](https://github.com/psrc/shiny-fixie/wiki/Trip-Linking)
 - [Shiny-Fixie App](https://github.com/psrc/shiny-fixie/wiki/Shiny%E2%80%90Fixie-App)
 
