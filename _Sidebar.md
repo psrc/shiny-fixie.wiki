@@ -1,4 +1,4 @@
-# [PSRC Household Travel Survey data cleaning project](https://github.com/psrc/shiny-fixie/wiki)
+# [PSRC Household Travel Survey Data Cleaning Project](https://github.com/psrc/shiny-fixie/wiki)
 
 The wiki describes the data cleaning process for the PSRC Household Travel Survey Program.
 
