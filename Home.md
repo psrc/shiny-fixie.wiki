@@ -28,7 +28,8 @@
 
     - update all derived variables from cleaned data
 
-5. Data cleaning tracker
+5. `hhts_cleaning` Database
 
-    - temporal data tables in `hhts_cleaning_temporal` database that tracks all data edits (includes all data edits and when the edits are made, but not who made the edits)
+    - a database that stores all data tables, views and stored procedures
+    - temporal data tables in `hhts_cleaning` database that tracks all data edits (includes all previous records and when records are valid from and valid to, but not who made the edits)
 
