@@ -1,4 +1,4 @@
-# PSRC Household Travel Survey data cleaning project
+# PSRC Household Travel Survey Data Cleaning Project
 
 ## Project Purpose and Goals
 
