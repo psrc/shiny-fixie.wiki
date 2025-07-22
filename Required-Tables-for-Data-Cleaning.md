@@ -34,16 +34,10 @@ why do we need to clean up variables in the trip table?
 
 3. manual input variables
 
-(variables that can be inferred from previous trip)
-
-    - "origin_lat"
-    - "origin_lng" 
-    - "origin_purpose"  
-
-(editable variables)
-
     - "depart_time_timestamp" 
     - "arrival_time_timestamp"
+    - "origin_lat"
+    - "origin_lng"
     - "dest_lat"
     - "dest_lng"               
     - "hhmember1"
@@ -61,7 +55,8 @@ why do we need to clean up variables in the trip table?
     - "hhmember13" 
     - "driver"
     - "travelers_hh"
-    - "travelers_nonhh"        
+    - "travelers_nonhh"    
+    - "origin_purpose"      
     - "dest_purpose"
     - "dest_purpose_other": check logic behind this variable
     - "mode_1"
