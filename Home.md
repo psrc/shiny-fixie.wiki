@@ -21,7 +21,7 @@
 
     Shiny-Fixie includes
 
-    - a shiny app designed for manual data cleaning
+    - a shiny user interface designed for manual data cleaning
     - a set of stored procedures (psrc/[hhts_cleaning](https://github.com/psrc/hhts_cleaning/tree/main)/[hhts_cleaning](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning)
 /[Stored Procedures](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning/Stored%20Procedures)) that update tables in database
 
