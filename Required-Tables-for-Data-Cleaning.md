@@ -1,4 +1,4 @@
-# Trip Table
+# Trip Table (HHSurvey.Trip)
 
 why do we need to clean up variables in the trip table?
 
@@ -139,3 +139,10 @@ variables below will be removed from HHSurvey.Trip table
     - "copied_trip"
     - "speed_flag"
     - "trace_quality_flag"
+
+# Error Flags (HHSurvey.trip_error_flags)
+
+- recid
+- person_id
+- tripnum
+- error_flag
