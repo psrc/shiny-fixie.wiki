@@ -22,7 +22,7 @@
     Shiny-Fixie includes
 
     - a shiny app designed for manual data cleaning
-    - a set of [stored procedures](https://github.com/psrc/travel-survey-QC-Clean/tree/main/survey_data_cleaning) that update tables in database
+    - a set of stored procedures ([travel-survey-QC-Clean repo](https://github.com/psrc/travel-survey-QC-Clean/tree/main/survey_data_cleaning)) that update tables in database
 
 4. Post-Fixie cleaning
 
