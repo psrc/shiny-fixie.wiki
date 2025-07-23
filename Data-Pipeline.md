@@ -6,6 +6,9 @@
     - raw data tables
     - data cleaning codebook
 
+- data notes:
+    - NULL codes: unify all NULL codes to -995 (not 995)
+
 ## Step 1: [Rulesy](https://github.com/psrc/shiny-fixie/wiki/Rulesy)
 
 Rulesy cleans data programmatically, performs trip linking and preps tables for Shiny-Fixie
