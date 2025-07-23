@@ -86,6 +86,7 @@ why do we need to clean up variables in the trip table?
     - "dest_geog"
     - "dest_county"           
     - "dest_city" 
+    - "dest_zip"
     - "dest_is_home"
     - "dest_is_work" 
     - "travelers_total" 
@@ -127,7 +128,6 @@ variables below will be removed from HHSurvey.Trip table
     - "d_in_region"
     - "d_puma10"              
     - "d_bg" 
-    - "dest_zip"
     - "svy_complete"
     - "day_iscomplete"
 
