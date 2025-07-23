@@ -48,9 +48,15 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 8. Flag inconsistencies for further scrutiny
 
 # steps to get Rulesy ready for data cleaning
-
-- check trip linking process with modeling team
-    - involved stored procedures: 
-[HHSurvey.trip_link_prep.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.trip_link_prep.sql), 
-[HHSurvey.link_trips.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.link_trips.sql), 
-[HHSurvey.examine_link_ingredients.sql](https://github.com/psrc/hhts_cleaning/blob/d6c6b3949d64d15ddb88826baab030dfd71003ce/hhts_cleaning/Stored%20Procedures/HHSurvey.examine_link_ingredients.sql#L5)
+ 
+- Stored procedures for the 6 main Shiny-Fixie functions and their depending procedures 
+    - [completed] Dismiss Flag (check in source control - push changes to github)
+    - [next] Add trip
+    - [next] Delete Trip ([remove_trip.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.remove_trip.sql)): 
+        - test if remove_trip.sql is correct
+        - test if [HHSurvey.recalculate_after_edit.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.recalculate_after_edit.sql), [HHSurvey.tripnum_update.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.tripnum_update.sql) are correct
+        - add to remove_trip.sql script so that it also runs all follow up procedures (tripnum_update.sql and recalculate_after_edit.sql)
+    - [if we have time] trip linking and trip unlinking 
+    - [hold off] split from traces (not sure if data structure is the same over the years)
+- [Other rulsey components](https://github.com/psrc/shiny-fixie/wiki/Rulesy#processes): 
+    - check trip linking process with modeling team
