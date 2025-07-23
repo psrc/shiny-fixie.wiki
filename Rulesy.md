@@ -52,10 +52,7 @@ Rulesy cleans data programmatically, performs trip linking and preps tables for 
 - Stored procedures for the 6 main Shiny-Fixie functions and their depending procedures 
     - [completed] Dismiss Flag (check in source control - push changes to github)
     - [next] Add trip
-    - [next] Delete Trip ([remove_trip.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.remove_trip.sql)): 
-        - test if remove_trip.sql is correct
-        - test if [HHSurvey.recalculate_after_edit.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.recalculate_after_edit.sql), [HHSurvey.tripnum_update.sql](https://github.com/psrc/hhts_cleaning/blob/main/hhts_cleaning/Stored%20Procedures/HHSurvey.tripnum_update.sql) are correct
-        - add to remove_trip.sql script so that it also runs all follow up procedures (tripnum_update.sql and recalculate_after_edit.sql)
+    - [next] Delete Trip
     - [if we have time] trip linking and trip unlinking 
     - [hold off] split from traces (not sure if data structure is the same over the years)
 - [Other rulsey components](https://github.com/psrc/shiny-fixie/wiki/Rulesy#processes): 
