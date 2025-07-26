@@ -23,18 +23,15 @@ These are the full list of update queries and stored procedures to go through fo
     - Send update query to database 
     - Trigger stored procedures: update_tripnum, recalculate_after_edit, generate_error_flags 
 
- 
 
 3. Dismiss flag 
     - Trigger stored procedures: dismiss_flag
 
- 
-
 4. Delete trip 
     - Trigger stored procedures: remove_trip, update_tripnum, generate_error_flags 
 
-5. Trip linking 
+5. Link Trip
     - Trigger stored procedure: link_trip_via_id (list of recid required) 
 
-6. Trip unlinking 
-    - require trace data!
+6. Unlink Trip
+    - unlink trips that were linked in the trip linking process
