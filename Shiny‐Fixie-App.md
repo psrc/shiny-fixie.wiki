@@ -13,7 +13,7 @@ These are the full list of update queries and stored procedures to go through fo
         - arrival time must be later than departure time
         - More validations? ([Issue #30](https://github.com/psrc/shiny-fixie/issues/30))
     - Send update query to database: Identify edited variables and their values to write update queries 
-    - Trigger stored procedures: recalculate_after_edit, generate_error_flags 
+    - Trigger stored procedures: after_edits(recalculate_after_edit, generate_error_flags)
 
  
 
@@ -25,7 +25,7 @@ These are the full list of update queries and stored procedures to go through fo
 
 
 3. Dismiss flag 
-    - Trigger stored procedures: dismiss_flag
+    - Trigger stored procedures: dismiss_flag(update `psrc_resolved` value, generate_error_flags)
 
 4. Delete trip 
     - Trigger stored procedures: remove_trip, update_tripnum, generate_error_flags 
