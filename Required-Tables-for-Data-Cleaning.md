@@ -70,9 +70,7 @@ why do we need to clean up variables in the trip table?
 
     - "distance_miles"
     - "travel_time"
-    - "speed_mph"
-    - "travel_dow"      
-    - "duration_minutes"
+    - "speed_mph"    
     - "origin_geog"           
     - "dest_geog"
     - "dest_county"           
@@ -106,6 +104,7 @@ variables below will be removed from HHSurvey.Trip table
     - "arrival_time_hour"
     - "arrival_time_minute"   
     - "arrival_time_second"
+    - "duration_minutes"
     - "o_in_region"
     - "o_puma10"
     - "o_bg"                  
