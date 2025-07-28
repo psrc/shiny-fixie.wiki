@@ -25,7 +25,6 @@ why do we need to clean up variables in the trip table?
     - "daynum"   
     - "day_id"
     - "tripid"
-    - "survey_year"
 
 2. variables that need automated assignment
 
@@ -71,17 +70,9 @@ why do we need to clean up variables in the trip table?
 
     - "distance_miles"
     - "travel_time"
-    - "is_access"             
-    - "is_egress"
-    - "has_access"            
-    - "has_egress" 
     - "speed_mph"
-    - "travel_dow"
-    - "distance_meters"       
+    - "travel_dow"      
     - "duration_minutes"
-    - "duration_seconds" 
-    - "dwell_mins"            
-    - "is_transit"
     - "origin_geog"           
     - "dest_geog"
     - "dest_county"           
@@ -93,13 +84,6 @@ why do we need to clean up variables in the trip table?
 
 5. variables that are only used for cleaning purpose (remove before final version)
 
-    - "user_added"            
-    - "user_merged"
-    - "user_split"            
-    - "analyst_merged"
-    - "analyst_split"         
-    - "analyst_split_loop"     
-    - "flag_teleport"
     - "psrc_inserted"         
     - "revision_code"
     - "psrc_resolved"         
@@ -131,14 +115,30 @@ variables below will be removed from HHSurvey.Trip table
     - "svy_complete"
     - "day_iscomplete"
 
-2. unnecessary variables: variables that will never be used at PSRC
+2. unnecessary variables: variables that will never be used in data cleaning
 
+    - "distance_meters" 
+    - "duration_seconds" 
+    - "dwell_mins"            
+    - "is_transit"
+    - "user_added"            
+    - "user_merged"
+    - "user_split"            
+    - "analyst_merged"
+    - "analyst_split"         
+    - "analyst_split_loop"     
+    - "flag_teleport"
+    - "is_access"             
+    - "is_egress"
+    - "has_access"            
+    - "has_egress" 
     - "mode_type"
     - "origin_purpose_cat"
     - "dest_purpose_cat" 
     - "copied_trip"
     - "speed_flag"
     - "trace_quality_flag"
+    - "survey_year"
 
 # Error Flags (HHSurvey.trip_error_flags)
 
