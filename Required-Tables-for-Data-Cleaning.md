@@ -93,7 +93,7 @@ variables below will be removed from HHSurvey.Trip table
 
 1. calculated variables after cleaning process is completed (in Post-Fixie step)
  
-    - "traveldate"    
+    - "traveldate": the date of departure but with a 3am boundary
     - "depart_date"
     - "depart_dow"
     - "depart_time_hour"
