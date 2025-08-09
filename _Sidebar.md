@@ -14,5 +14,5 @@ The wiki describes the data cleaning process for the PSRC Household Travel Surve
 
 ### Related Repositories
 
-- [hhts_cleaning Database](https://github.com/psrc/hhts_cleaning/tree/main/hhts_cleaning)
+- [hhts_cleaning Database](https://github.com/psrc/hhts_cleaning)
 - [travel-survey-QC-Clean](https://github.com/psrc/travel-survey-QC-Clean/tree/main/survey_data_cleaning)
