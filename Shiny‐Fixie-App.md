@@ -35,3 +35,10 @@ These are the full list of update queries and stored procedures to go through fo
 
 6. Unlink Trip
     - unlink trips that were linked in the trip linking process
+
+### Potential improvements
+
+- identify when origin or destination is home/work/school (change map place icon to corresponding locations)
+- enter home/work/school coordinates in origin and destination with buttons
+- add link to google map from trip table (so that people won't need to go into edit trip all the time)
+- additional tab for going through user input values: dest_purpose_other/ mode_specify_other/ other race
