@@ -43,6 +43,7 @@
 - 5 - Home or work purpose by location
 - 6 - Missing purpose assigned by common destination within household
  
+other codes
 - 7 - Impute missing mode by speed
 - 8 - Link trip
 - 12 - Revise excessive speed (with distance matrix API travel time)
