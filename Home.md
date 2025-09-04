@@ -37,17 +37,18 @@
 ## Revision Code
 
 1-6 are missing/error dest_purpose recodes:
-1 - Return leg of loop trip to 'Home'
-2 - Pickup/dropoff by behavior
-4 - School purpose by location
-5 - Home or work purpose by location
-6 - Missing purpose assigned by common destination within household
+- 1 - Return leg of loop trip to 'Home'
+- 2 - Pickup/dropoff by behavior
+- 4 - School purpose by location
+- 5 - Home or work purpose by location
+- 6 - Missing purpose assigned by common destination within household
  
-7 - Impute missing mode by speed
-8 - Link trip
-12 - Revise excessive speed (with distance matrix API travel time)
-13 - Impute purpose from destination (using location recognition API)
+- 7 - Impute missing mode by speed
+- 8 - Link trip
+- 12 - Revise excessive speed (with distance matrix API travel time)
+- 13 - Impute purpose from destination (using location recognition API)
  
-4 is obsolete (we don't collect license data anymore); I've chosen not to run the procedures behind 9-11 (silent passenger insertions; recode when work purpose assigned to accompanying dependents), and 14 isn't relevant either (split trip from traces; trace data changed in 2023).
+- 4 is obsolete (we don't collect license data anymore); I've chosen not to run the procedures behind 9-11 (silent passenger insertions; recode when work purpose assigned to accompanying dependents), and 14 isn't relevant either (split trip from traces; trace data changed in 2023).
+
  
 
