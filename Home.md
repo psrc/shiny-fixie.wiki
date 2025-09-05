@@ -44,13 +44,14 @@
 - 6 - Missing purpose assigned by common destination within household
  
 other codes
+
 - 7 - Impute missing mode by speed
 - 8 - Link trip
 - 12 - Revise excessive speed (with distance matrix API travel time)
 - 13 - Impute purpose from destination (using location recognition API)
 - 15 - Shiny-Fixie manual data edit
  
-- 4 is obsolete (we don't collect license data anymore); I've chosen not to run the procedures behind 9-11 (silent passenger insertions; recode when work purpose assigned to accompanying dependents), and 14 isn't relevant either (split trip from traces; trace data changed in 2023).
+4 is obsolete (we don't collect license data anymore); I've chosen not to run the procedures behind 9-11 (silent passenger insertions; recode when work purpose assigned to accompanying dependents), and 14 isn't relevant either (split trip from traces; trace data changed in 2023).
 
  
 
