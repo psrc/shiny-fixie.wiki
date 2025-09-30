@@ -1,6 +1,7 @@
 ## Cleaning Notes (in-progress)
 
 - Airport trips: link the drive to park-n-fly with the final leg to Sea-Tac airport, but not the flight. 
+    - How should we flag the airport trip for air travel? (not working at the airport)
 - "Driver" field: make sure to fill in this field for vehicle trips (add validation?). After error flag cleared: check if all vehicle trips have one driver
 
 
