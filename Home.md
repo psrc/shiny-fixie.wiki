@@ -17,7 +17,7 @@
     - a set of scripts in SQL for automatic data cleaning process, identifying error flags and generating tables ready for Shiny-Fixie
  
 
-3. [Manual data cleaning with Shiny-Fixie](https://github.com/psrc/shiny-fixie/wiki/Shiny%E2%80%90Fixie-App)
+3. [Manual data cleaning with Shiny-Fixie](https://github.com/psrc/shiny-fixie/wiki/Manual-Data-Cleaning-with-Shiny%E2%80%90Fixie)
 
     Shiny-Fixie includes
 
