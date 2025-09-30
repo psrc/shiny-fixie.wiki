@@ -1,3 +1,11 @@
+## Cleaning Notes (in-progress)
+
+- Airport trips: link the drive to park-n-fly with the final leg to Sea-Tac airport, but not the flight. 
+- "Driver" field: make sure to fill in this field for vehicle trips (add validation?). After error flag cleared: check if all vehicle trips have one driver
+
+
+## Shiny-Fixie
+
 The Shiny-Fixie app collects data edits and executes update query/ stored procedures to update tables in database
 
 
