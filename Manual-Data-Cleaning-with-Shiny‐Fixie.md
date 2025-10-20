@@ -51,3 +51,11 @@ These are the full list of update queries and stored procedures to go through fo
 - enter home/work/school coordinates in origin and destination with buttons
 - add link to google map from trip table (so that people won't need to go into edit trip all the time)
 - additional tab for going through user input values: dest_purpose_other/ mode_specify_other/ other race
+
+[Mike email on 10/17/2025]
+The one other feature I’d love to have is more involved—a map to show travel pattern across multiple trips. The design choices involved would be worth having a discussion between the three of us, I think. Some of those would be whether to:
+- Feature it on a separate tab, or a pane on the editor tab (if space could be consolidated)
+- Display only trips selected by clicking (as prior to linking), or a full day at a time (with control to move between days)
+- Only show coordinates, or show trips as arrows
+- Use color ramp for earlier -> later, or label with timestamps (or perhaps color plus hover labels)
+
